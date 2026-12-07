@@ -17,7 +17,6 @@
       --ink-muted: #64748B;
       --accent: #0D9488;
       --accent-dark: #0F766E;
-      --accent-soft: #F0FDFA;
       --border: #E2E8F0;
       --bg-subtle: #F8FAFC;
     }
@@ -32,12 +31,12 @@
       background: #E2E8F0;
       color: var(--ink-primary);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      font-size: 10pt;
-      line-height: 1.44;
+      font-size: 9.8pt;
+      line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Screen-only floating toolbar */
+    /* Screen-only toolbar */
     .screen-toolbar {
       position: sticky;
       top: 0;
@@ -61,7 +60,6 @@
     .toolbar-title {
       font-size: 13px;
       font-weight: 700;
-      letter-spacing: -0.01em;
     }
 
     .toolbar-sub {
@@ -108,7 +106,6 @@
       background: rgba(255, 255, 255, 0.16);
     }
 
-    /* Page container on screen */
     .resume-wrapper {
       display: flex;
       flex-direction: column;
@@ -117,12 +114,12 @@
       padding: 28px 16px 48px;
     }
 
-    /* Exact A4 Sheet */
+    /* Exact A4 Sheet with comfortable breathing room */
     .a4-page {
       width: 210mm;
       height: 297mm;
       background: #FFFFFF;
-      padding: 13mm 15mm 12mm;
+      padding: 14mm 15mm 12mm;
       box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
       display: flex;
       flex-direction: column;
@@ -140,7 +137,7 @@
     .resume-header {
       border-bottom: 2px solid var(--ink-primary);
       padding-bottom: 9pt;
-      margin-bottom: 10pt;
+      margin-bottom: 11pt;
     }
 
     .header-top {
@@ -151,27 +148,26 @@
     }
 
     .candidate-name {
-      font-size: 21pt;
+      font-size: 20.5pt;
       font-weight: 800;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.02em;
       color: var(--ink-primary);
       line-height: 1.1;
     }
 
     .candidate-location {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 8.5pt;
-      font-weight: 600;
+      font-size: 8.4pt;
+      font-weight: 500;
       color: var(--ink-muted);
       white-space: nowrap;
     }
 
     .target-title {
       margin-top: 3pt;
-      font-size: 10.5pt;
+      font-size: 10.2pt;
       font-weight: 700;
       color: var(--accent-dark);
-      letter-spacing: -0.01em;
     }
 
     .contact-bar {
@@ -179,8 +175,8 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 5pt 10pt;
-      font-size: 8.8pt;
+      gap: 4pt 9pt;
+      font-size: 8.6pt;
       color: var(--ink-secondary);
     }
 
@@ -198,12 +194,11 @@
 
     .sep {
       color: #CBD5E1;
-      font-weight: 400;
     }
 
-    /* Section Styling */
+    /* Sections */
     .section {
-      margin-bottom: 10.5pt;
+      margin-bottom: 11.5pt;
       page-break-inside: avoid;
       break-inside: avoid;
     }
@@ -213,24 +208,20 @@
     }
 
     .section-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 9.2pt;
+      font-size: 9pt;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       color: var(--ink-primary);
       border-left: 3.5px solid var(--accent);
       background: var(--bg-subtle);
       padding: 3.5pt 8pt;
-      margin-bottom: 6.5pt;
+      margin-bottom: 7pt;
     }
 
-    /* Executive Summary */
     .summary-text {
-      font-size: 9.6pt;
-      line-height: 1.48;
+      font-size: 9.5pt;
+      line-height: 1.5;
       color: var(--ink-secondary);
     }
 
@@ -239,7 +230,7 @@
       font-weight: 600;
     }
 
-    /* Core Competencies 3-Column Matrix */
+    /* 3-Column Skills Matrix */
     .competency-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -254,7 +245,7 @@
     }
 
     .competency-card h3 {
-      font-size: 8.8pt;
+      font-size: 8.7pt;
       font-weight: 700;
       color: var(--accent-dark);
       margin-bottom: 3.5pt;
@@ -263,14 +254,14 @@
     }
 
     .competency-card p {
-      font-size: 8.4pt;
-      line-height: 1.45;
+      font-size: 8.3pt;
+      line-height: 1.46;
       color: var(--ink-secondary);
     }
 
-    /* Experience / Project Cards */
+    /* Entries */
     .entry {
-      margin-bottom: 9.5pt;
+      margin-bottom: 10.5pt;
       page-break-inside: avoid;
       break-inside: avoid;
     }
@@ -287,15 +278,15 @@
     }
 
     .entry-title {
-      font-size: 10.2pt;
+      font-size: 10pt;
       font-weight: 700;
       color: var(--ink-primary);
     }
 
     .entry-period {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 8.3pt;
-      font-weight: 600;
+      font-size: 8.2pt;
+      font-weight: 500;
       color: var(--ink-muted);
       white-space: nowrap;
     }
@@ -311,20 +302,20 @@
     }
 
     .entry-role {
-      font-size: 8.9pt;
+      font-size: 8.8pt;
       font-weight: 600;
       color: var(--accent-dark);
     }
 
     .entry-stack {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 7.9pt;
+      font-size: 7.8pt;
       color: var(--ink-muted);
     }
 
     .entry-links {
-      margin-top: 2pt;
-      margin-bottom: 4pt;
+      margin-top: 1pt;
+      margin-bottom: 4.5pt;
       font-size: 8.3pt;
       color: var(--ink-secondary);
     }
@@ -343,10 +334,10 @@
 
     .bullet-list li {
       position: relative;
-      padding-left: 11pt;
-      margin-bottom: 3.5pt;
-      font-size: 9.2pt;
-      line-height: 1.44;
+      padding-left: 10.5pt;
+      margin-bottom: 3.8pt;
+      font-size: 9.1pt;
+      line-height: 1.46;
       color: var(--ink-secondary);
     }
 
@@ -355,12 +346,12 @@
     }
 
     .bullet-list li::before {
-      content: "▪";
+      content: "•";
       position: absolute;
-      left: 0;
+      left: 1pt;
       top: 0;
       color: var(--accent);
-      font-size: 8.5pt;
+      font-weight: 700;
     }
 
     .bullet-list li strong {
@@ -368,12 +359,12 @@
       font-weight: 600;
     }
 
-    /* Education Block */
+    /* Education */
     .edu-box {
       border: 1px solid var(--border);
       border-left: 3px solid var(--ink-primary);
       border-radius: 5px;
-      padding: 8pt 10pt;
+      padding: 8.5pt 10.5pt;
       background: var(--bg-subtle);
     }
 
@@ -381,22 +372,21 @@
       margin-top: 5pt;
       font-size: 8.8pt;
       color: var(--ink-secondary);
-      line-height: 1.45;
+      line-height: 1.48;
     }
 
     .coursework-row strong {
       color: var(--ink-primary);
     }
 
-    /* Page 2 Continuation Header */
     .page2-mini-header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid var(--border);
       padding-bottom: 5pt;
-      margin-bottom: 10pt;
-      font-size: 8.4pt;
+      margin-bottom: 11pt;
+      font-size: 8.3pt;
       color: var(--ink-muted);
     }
 
@@ -405,7 +395,6 @@
       font-weight: 700;
     }
 
-    /* Page Footer */
     .page-footer {
       border-top: 1px solid #F1F5F9;
       padding-top: 5pt;
@@ -416,7 +405,6 @@
       color: #94A3B8;
     }
 
-    /* Print Styles */
     @page {
       size: A4 portrait;
       margin: 0;
@@ -459,15 +447,14 @@
   </style>
 </head>
 <body>
-  <!-- Screen-only Export Toolbar -->
   <div class="screen-toolbar">
     <div class="toolbar-left">
-      <div class="toolbar-title">Executive 2-Page A4 Resume — Jirath Kanaraksanti</div>
-      <div class="toolbar-sub">Press Print → Save as PDF (Margins: None / Default, Background Graphics: On) → Filename: Jirath_Kanaraksanti_Resume.pdf</div>
+      <div class="toolbar-title">2-Page A4 Resume — Jirath Kanaraksanti</div>
+      <div class="toolbar-sub">Click Print → Save as PDF (Paper: A4, Margins: None, Background graphics: On) → Jirath_Kanaraksanti_Resume.pdf</div>
     </div>
     <div class="toolbar-actions">
       <a href="/" class="btn btn-ghost">← Back to Portfolio</a>
-      <button type="button" class="btn btn-primary" onclick="window.print()">Print / Export PDF</button>
+      <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save as PDF</button>
     </div>
   </div>
 
@@ -497,39 +484,39 @@
 
         <!-- 2. Executive Summary -->
         <section class="section">
-          <h2 class="section-title">Executive Summary</h2>
+          <h2 class="section-title">Profile Summary</h2>
           <p class="summary-text">
-            <strong>System Designer, Analyst, and Project Coordinator</strong> with a Computer Science degree from
-            <strong>Chulalongkorn University (June 2026)</strong>, leveraging technical fluency to bridge business stakeholders and
-            engineering execution. Proven track record translating complex operational, financial, and regulatory rules into
-            <strong>deterministic State Machines, ERP/AI automation pipelines, and Hybrid-Offline architectures</strong> while leading
-            cross-functional teams across <strong>5 major operational projects</strong>. Focused on eliminating manual bottlenecks,
-            enforcing data integrity, and designing fault-tolerant workflows built for real-world reliability.
+            Computer Science graduate from <strong>Chulalongkorn University (June 2026)</strong> focused on
+            <strong>System Analysis, Business Analysis, and Project Coordination</strong>. I enjoy working at the
+            intersection of operations and engineering—turning messy day-to-day rules into clear specifications,
+            practical AI/ERP workflows, and backup plans that hold up in real use. Previously led student sub-teams
+            across <strong>5 major club projects</strong> and built production tools for family business accounting and
+            offline field camps.
           </p>
         </section>
 
         <!-- 3. Core Competencies & Tools Matrix -->
         <section class="section">
-          <h2 class="section-title">Core Competencies &amp; Tools Matrix</h2>
+          <h2 class="section-title">Core Competencies &amp; Tools</h2>
           <div class="competency-grid">
             <div class="competency-card">
               <h3>System Analysis &amp; Design</h3>
               <p>
-                Requirements Gathering (BRD/SRS) • State Machine Modeling • Data Flow &amp; Pipeline Mapping •
-                ERP &amp; Tax Workflow Rules • Algorithm Design (Graph Theory) • Narrative &amp; Business Logic Validation
+                Requirements Gathering (BRD/SRS) • State Machine Modeling • Data Flow Mapping •
+                ERP &amp; Thai Tax Workflow Rules • Graph Algorithm Design • Business &amp; Narrative Logic Validation
               </p>
             </div>
             <div class="competency-card">
               <h3>Project &amp; Stakeholder Mgmt</h3>
               <p>
-                Project Organization &amp; Timeline Control • Stakeholder Alignment • Agile/Scrum Fundamentals •
-                End-to-End UAT &amp; QA Governance • Risk, Crisis &amp; Fallback Planning • Cross-Team Coordination
+                Project Planning &amp; Timelines • Stakeholder Coordination • Agile/Scrum Fundamentals •
+                End-to-End UAT &amp; QA Testing • Risk &amp; Fallback Planning • Cross-Team Operations
               </p>
             </div>
             <div class="competency-card">
               <h3>AI Automation &amp; Tech Literacy</h3>
               <p>
-                Gemini API (Multimodal OCR &amp; Prompt Contracts) • Google Apps Script &amp; Workspace •
+                Gemini API (OCR &amp; Structured Prompts) • Google Apps Script &amp; Workspace •
                 LINE Messaging API / Webhooks • Python, Streamlit, TypeScript, React, C# (Unity), Java • Git/GitHub, Vitest
               </p>
             </div>
@@ -538,67 +525,62 @@
 
         <!-- 4. Featured System Architecture & Implementation Experience -->
         <section class="section">
-          <h2 class="section-title">Featured System Architecture &amp; Implementation Experience</h2>
+          <h2 class="section-title">Featured System Design &amp; Implementation</h2>
 
-          <!-- Project 1: HornBill ERP System -->
+          <!-- HornBill ERP -->
           <article class="entry">
             <div class="entry-header">
-              <h3 class="entry-title">HornBill ERP System — Family Business Accounting ERP &amp; AI OCR Bot</h3>
+              <h3 class="entry-title">HornBill ERP System — Family Business Accounting Bot</h3>
               <span class="entry-period">Aug 2026 – Present</span>
             </div>
             <div class="entry-subrow">
-              <span class="entry-role">System Analyst &amp; Workflow Architect (Real-World Family Business Implementation)</span>
+              <span class="entry-role">System Analyst &amp; Workflow Designer (Family Business ERP)</span>
               <span class="entry-stack">LINE Messaging API • Google Apps Script • Gemini API (OCR) • Google Workspace</span>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Eliminated slow, error-prone manual financial entry</strong> by architecting an end-to-end LINE OA accounting bot
-                powered by Gemini API (Structured JSON OCR) to parse complex receipts, tax invoices, and expense slips directly into
-                Google Sheets ERP ledgers and automated accounting reports.
+                <strong>Replaced manual receipt entry</strong> by designing a LINE chatbot with Gemini OCR that reads
+                slips and tax invoices, checks for duplicates (Vendor Tax ID + Document No.), and writes clean entries
+                straight into Google Sheets accounting reports.
               </li>
               <li>
-                <strong>Modeled a 7-step Interactive State Machine</strong> via webhook and LINE Flex/Postback UI governing
-                ingestion, validation, interactive confirmation, and pre/post-save field editing (12 OCR fields + 6 accounting/tax fields)
-                while maintaining an immutable Master Data audit trail and regenerating PDF payment vouchers on edits.
+                <strong>Mapped a 7-step interactive workflow</strong> using LINE Flex/Postback buttons so staff can
+                review, confirm, or edit fields before and after saving (12 OCR fields + 6 accounting/tax fields) while
+                keeping an untouched Master Data audit log and regenerating PDF vouchers automatically.
               </li>
               <li>
-                <strong>Translated Thai Revenue Department compliance rules into deterministic system checks</strong>, including VAT input
-                tax claim eligibility (Sections 86/4, 86/6, 82/3, 82/5), Withholding Tax (WHT) guidance under Tor.Por. 4/2528, P.N.D. 3/53
-                classification from Tax ID checksums, and duplicate-invoice prevention (Vendor Tax ID + Document No.).
-              </li>
-              <li>
-                <strong>Engineered 24/7 production reliability &amp; directed end-to-end UAT</strong> by resolving API rate-limiting
-                bottlenecks (exponential backoff for 429/503, per-user locking, webhook secret validation, and replyToken optimization)
-                alongside an Auto-Discovery health protocol to prevent endpoint drift.
+                <strong>Built Thai Revenue Department rules into the flow</strong>—checking VAT input-tax eligibility
+                (Sections 86/4, 86/6, 82/3, 82/5), suggesting WHT rates (Tor.Por. 4/2528) and P.N.D. 3/53 filing from
+                Tax ID checksums, and handling API rate limits (429/503 retries, per-user locks, and auto-discovery) for
+                reliable 24/7 operation.
               </li>
             </ul>
           </article>
 
-          <!-- Project 2: Monito AnurakSciCU -->
+          <!-- Monito AnurakSciCU -->
           <article class="entry">
             <div class="entry-header">
-              <h3 class="entry-title">Monito AnurakSciCU — Hybrid-Offline Matchmaking &amp; Field Operations Web App</h3>
+              <h3 class="entry-title">Monito AnurakSciCU — Hybrid-Offline Camp Matchmaking App</h3>
               <span class="entry-period">May – Nov 2026</span>
             </div>
             <div class="entry-subrow">
-              <span class="entry-role">System Designer &amp; Developer (Chulalongkorn Conservation Camp Operations)</span>
-              <span class="entry-stack">Python • Streamlit • Google Sheets API • openpyxl • PBKDF2 HMAC-SHA256</span>
+              <span class="entry-role">System Designer &amp; Developer (Chulalongkorn Conservation Camp)</span>
+              <span class="entry-stack">Python • Streamlit • Google Sheets API • openpyxl • PBKDF2</span>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Solved zero-internet field constraints for remote forest reserve camps</strong> by architecting a Hybrid-Offline
-                system pairing Google Sheets API as a Headless CMS (with cache and batch updates to minimize API calls) with automated
-                Excel (<code>openpyxl</code>) workbook exports for seamless off-grid execution.
+                <strong>Planned for zero-internet forest camps</strong> by pairing Google Sheets API as an online CMS
+                (with caching and batch updates) with automatic Excel (<code>openpyxl</code>) exports so camp staff can
+                run pairings completely offline when signal drops.
               </li>
               <li>
-                <strong>Formulated complex camp pairing rules (locked pairs, blocked pairs, and role constraints)</strong> into a
-                <strong>Hamiltonian Cycle closed-loop algorithm</strong> with pre-solve conflict detection and best-effort fallback,
-                eliminating sub-loops, self-pairings, and unmatched participants.
+                <strong>Turned complex camp rules (locked pairs, blocked pairs, and role limits)</strong> into a
+                closed-loop <strong>Hamiltonian Cycle</strong> matching solver with upfront conflict checks, ensuring
+                every participant is matched cleanly with no broken sub-loops.
               </li>
               <li>
-                <strong>Hardened operational security and data integrity</strong> by implementing PBKDF2 HMAC-SHA256 admin
-                authentication, brute-force login rate-limiting, device-token locking with admin override, and automated timestamped
-                sheet backups prior to write operations.
+                <strong>Protected participant privacy and admin data</strong> using PBKDF2 HMAC-SHA256 login hashing,
+                rate-limiting, device-token locks with admin unlock controls, and automatic sheet backups before each save.
               </li>
             </ul>
           </article>
@@ -606,7 +588,7 @@
       </div>
 
       <footer class="page-footer">
-        <span>Jirath Kanaraksanti — Executive Resume</span>
+        <span>Jirath Kanaraksanti — Resume</span>
         <span>Page 1 of 2</span>
       </footer>
     </section>
@@ -623,42 +605,39 @@
         <section class="section">
           <h2 class="section-title">System &amp; Product Design Projects</h2>
 
-          <!-- Senior CS Project: Mystery of the Forest -->
+          <!-- Mystery of the Forest -->
           <article class="entry">
             <div class="entry-header">
               <h3 class="entry-title">Mystery of the Forest: Hidden Village — 2D Interactive Mystery Game</h3>
               <span class="entry-period">Aug 2025 – May 2026</span>
             </div>
             <div class="entry-subrow">
-              <span class="entry-role">Core Systems &amp; Narrative Designer (Senior Computer Science Capstone Project)</span>
-              <span class="entry-stack">Unity • C# • Branching State &amp; Dialogue Logic • Async Scene Pipeline</span>
+              <span class="entry-role">Core Systems &amp; Narrative Designer (Senior CS Capstone Project)</span>
+              <span class="entry-stack">Unity • C# • State &amp; Dialogue Logic • Async Scene Pipeline</span>
             </div>
             <div class="entry-links">
               Playable Build: <a href="https://1n1ndaggfoo.itch.io/mystery-of-the-forest-hidden-village" target="_blank" rel="noopener noreferrer">1n1ndaggfoo.itch.io/mystery-of-the-forest-hidden-village</a>
               <span class="sep"> | </span>
-              Source: <a href="https://github.com/1n1nJirath/Mystery-of-the-Forest-Hidden-Village" target="_blank" rel="noopener noreferrer">github.com/1n1nJirath/Mystery-of-the-Forest-Hidden-Village</a>
+              GitHub: <a href="https://github.com/1n1nJirath/Mystery-of-the-Forest-Hidden-Village" target="_blank" rel="noopener noreferrer">github.com/1n1nJirath/Mystery-of-the-Forest-Hidden-Village</a>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Designed a contradiction-free branching narrative framework</strong> by modeling investigation progression as a
-                centralized World-State &amp; Clue Flag Registry guarded by strict Boolean precondition validators, ensuring non-linear
-                player exploration never triggers plot contradictions or deadlocked dialogue branches.
+                <strong>Prevented plot contradictions across branching paths</strong> by designing a central Clue &amp;
+                World-State registry with strict precondition checks on every dialogue node, so NPCs always respond
+                consistently no matter what order players explore.
               </li>
               <li>
-                <strong>Architected non-blocking asynchronous scene loading pipelines and responsive UI flows</strong> to decouple asset
-                transitions from main-thread rendering and maintain consistent dialogue/clue-journal usability across aspect ratios.
-              </li>
-              <li>
-                <strong>Scoped gameplay mechanics, state diagrams, and multiple-ending resolution rules</strong> from initial system
-                design documentation through final playable release on itch.io and clean source packaging on GitHub.
+                <strong>Structured smooth gameplay and UI flow</strong> with asynchronous scene loading (avoiding
+                freeze frames during transitions), responsive dialogue/journal layouts, and verified multi-ending logic
+                published to itch.io.
               </li>
             </ul>
           </article>
 
-          <!-- Additional Production System: The Krampus Eve -->
+          <!-- The Krampus Eve -->
           <article class="entry">
             <div class="entry-header">
-              <h3 class="entry-title">The Krampus Eve — Host-Authoritative Realtime Multi-Screen Party Platform</h3>
+              <h3 class="entry-title">The Krampus Eve — Realtime Multi-Screen Party Game Platform</h3>
               <span class="entry-period">Nov 2026</span>
             </div>
             <div class="entry-subrow">
@@ -666,21 +645,21 @@
               <span class="entry-stack">React • TypeScript • Supabase Realtime • Vitest (53/53 Tests) • Vercel</span>
             </div>
             <div class="entry-links">
-              Live App: <a href="https://krampus-eve-party.vercel.app" target="_blank" rel="noopener noreferrer">krampus-eve-party.vercel.app</a>
+              Live Web App: <a href="https://krampus-eve-party.vercel.app" target="_blank" rel="noopener noreferrer">krampus-eve-party.vercel.app</a>
               <span class="sep"> | </span>
-              Source: <a href="https://github.com/1n1nJirath/krampus-eve-party" target="_blank" rel="noopener noreferrer">github.com/1n1nJirath/krampus-eve-party</a>
+              GitHub: <a href="https://github.com/1n1nJirath/krampus-eve-party" target="_blank" rel="noopener noreferrer">github.com/1n1nJirath/krampus-eve-party</a>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Reduced Supabase Realtime egress bandwidth by 90%+ (~35–50 KB → ~1.5–2.5 KB per broadcast)</strong> by
-                engineering compact state diffing (<code>stripStaticDataForSync</code> + client rehydration), host broadcast debouncing,
-                bounded exponential backoff, and monotonic <code>stateVersion</code> guards across <code>/admin</code>,
-                <code>/display</code> (Read-Only TV/Projector mode), and 4 mobile controllers (<code>/play</code>).
+                <strong>Cut Supabase Realtime data usage by 90%+ (~35–50 KB down to ~1.5–2.5 KB per update)</strong> by
+                stripping static presets before broadcast, debouncing host updates, adding bounded retry backoff, and
+                keeping <code>/admin</code> as the single source of truth for <code>/display</code> (TV/Projector mode)
+                and 4 mobile controllers (<code>/play</code>).
               </li>
               <li>
-                <strong>Established rigorous Pure Logic QA governance</strong> by decoupling all 4 live-event game economy engines into
-                deterministic modules backed by <strong>53/53 passing Vitest unit tests (8 test suites)</strong>, standby gatekeeping,
-                and idempotent <code>actionId</code> deduplication to prevent double-click race conditions.
+                <strong>Separated all 4 game scoring engines into testable pure logic</strong> covered by
+                <strong>53/53 passing Vitest unit tests (8 suites)</strong>, with standby gates and duplicate-click
+                guards to keep live university events running smoothly.
               </li>
             </ul>
           </article>
@@ -697,24 +676,22 @@
             </div>
             <div class="entry-subrow">
               <span class="entry-role">Environmental Conservation Club, Faculty of Science, Chulalongkorn University</span>
-              <span class="entry-stack">Operations Governance • Stakeholder Management • Crisis &amp; Risk Mitigation</span>
+              <span class="entry-stack">Project Delivery • Stakeholder Coordination • Contingency Planning</span>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Directed cross-functional internal sub-teams across 5 major operational projects</strong> (logistics, finance,
-                academic, and outreach), managing end-to-end schedules, task dependencies, and operational continuity on time and within scope.
+                <strong>Coordinated internal sub-teams across 5 major club projects</strong>, tracking timelines,
+                budgets, and handoffs between logistics, finance, academic, and outreach teams so every event delivered
+                on schedule.
               </li>
               <li>
-                <strong>Coordinated university administration, faculty stakeholders, and external ecological experts</strong> to plan and
-                deliver the <em>"Go Green Seminar: Wildlife Conservation Research"</em>, aligning academic requirements with event execution.
+                <strong>Worked directly with faculty staff and external wildlife researchers</strong> to organize the
+                <em>"Go Green Seminar: Wildlife Conservation Research"</em>, balancing academic requirements with
+                practical event operations.
               </li>
               <li>
-                <strong>Led crisis resolution and field contingency planning</strong> during remote conservation camps, translating real-time
-                operational risk management into structured fallback design directly applicable to enterprise IT &amp; SLA governance.
-              </li>
-              <li>
-                <strong>Spearheaded public relations and cross-faculty outreach campaigns</strong> to strengthen club positioning and
-                sustain active member engagement across academic terms.
+                <strong>Handled on-site issues and backup plans</strong> during remote field activities and led PR
+                campaigns to grow student participation across faculties.
               </li>
             </ul>
           </article>
@@ -726,7 +703,7 @@
 
           <div class="edu-box">
             <div class="entry-header">
-              <h3 class="entry-title">Bachelor of Science in Mathematics and Computer Science (Major in Computer Science)</h3>
+              <h3 class="entry-title">B.Sc. in Mathematics and Computer Science (Major in Computer Science)</h3>
               <span class="entry-period">Graduated June 2026</span>
             </div>
             <div class="entry-subrow" style="margin-bottom: 0;">
@@ -737,14 +714,14 @@
               UI Design • Mathematical Models
             </p>
             <p class="coursework-row" style="margin-top: 3pt;">
-              <strong>Languages:</strong> Thai (Native) • English (Professional Working Proficiency — Technical Specs, BRD/SRS &amp; Documentation)
+              <strong>Languages:</strong> Thai (Native) • English (Working Proficiency — Documentation, Specs &amp; Technical Communication)
             </p>
           </div>
         </section>
       </div>
 
       <footer class="page-footer">
-        <span>Jirath Kanaraksanti — Executive Resume</span>
+        <span>Jirath Kanaraksanti — Resume</span>
         <span>Page 2 of 2</span>
       </footer>
     </section>

@@ -135,16 +135,16 @@ export default function CvModal({ open, onClose }) {
             </header>
 
             {/* Profile Summary + Key Highlights */}
-            <section className="mt-3">
+            <section className="mt-2.5 print:mt-2">
               <SectionHeading>{cv.summaryTitle}</SectionHeading>
-              <p className="mt-1.5 text-[11px] leading-[1.52] text-slate-700">
+              <p className="mt-1 text-[10.8px] leading-[1.48] text-slate-700">
                 {cv.summaryText}
               </p>
-              <div className="mt-1.5 flex flex-wrap gap-1.5">
+              <div className="mt-1 flex flex-wrap gap-1.5">
                 {cv.keyBadges.map((badge) => (
                   <span
                     key={badge}
-                    className="rounded border border-teal-200 bg-teal-50/70 px-2 py-0.5 text-[10px] font-semibold text-teal-900"
+                    className="rounded border border-teal-200 bg-teal-50/70 px-2 py-0.5 text-[9.5px] font-semibold text-teal-900"
                   >
                     {badge}
                   </span>
@@ -153,20 +153,20 @@ export default function CvModal({ open, onClose }) {
             </section>
 
             {/* Education */}
-            <section className="mt-3">
+            <section className="mt-2.5 print:mt-2">
               <SectionHeading>{cv.educationTitle}</SectionHeading>
-              <div className="mt-1.5 flex flex-wrap items-baseline justify-between gap-2">
-                <p className="text-xs font-bold text-slate-900">
+              <div className="mt-1 flex flex-wrap items-baseline justify-between gap-2">
+                <p className="text-[11.5px] font-bold text-slate-900">
                   {education.degree}
                 </p>
-                <span className="font-mono text-[10.5px] font-semibold text-teal-800">
+                <span className="font-mono text-[10px] font-semibold text-teal-800">
                   {education.graduated}
                 </span>
               </div>
-              <p className="text-[11px] font-medium text-slate-700">
+              <p className="text-[10.5px] font-medium text-slate-700">
                 {education.institution}
               </p>
-              <p className="mt-0.5 text-[10.5px] leading-[1.45] text-slate-600">
+              <p className="mt-0.5 text-[10px] leading-[1.42] text-slate-600">
                 <span className="font-semibold text-slate-800">
                   {cv.courseworkPrefix}
                 </span>{' '}
@@ -175,30 +175,30 @@ export default function CvModal({ open, onClose }) {
             </section>
 
             {/* Featured Systems & Case Studies */}
-            <section className="mt-3">
+            <section className="mt-2.5 print:mt-2">
               <SectionHeading>{cv.projectsTitle}</SectionHeading>
-              <div className="mt-1.5 space-y-2.5">
+              <div className="mt-1 space-y-2 print:space-y-1.5">
                 {cv.structuredProjects.map((project) => (
                   <div
                     key={project.id}
                     className="border-l-2 border-slate-200 pl-2.5"
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <h3 className="text-[11.5px] font-bold text-slate-900">
+                      <h3 className="text-[11px] font-bold text-slate-900">
                         {project.title}
                       </h3>
-                      <span className="font-mono text-[10px] font-medium text-slate-500">
+                      <span className="font-mono text-[9.5px] font-medium text-slate-500">
                         {project.period}
                       </span>
                     </div>
-                    <p className="text-[10.5px] font-semibold text-[#0D9488]">
+                    <p className="text-[10px] font-semibold text-[#0D9488]">
                       {project.role}{' '}
                       <span className="font-normal text-slate-400">|</span>{' '}
-                      <span className="font-mono text-[10px] font-medium text-slate-600">
+                      <span className="font-mono text-[9.5px] font-medium text-slate-600">
                         {project.stack}
                       </span>
                     </p>
-                    <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[11px] leading-[1.5] text-slate-700">
+                    <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-[10.5px] leading-[1.44] text-slate-700">
                       {project.bullets.map((bullet) => (
                         <li key={bullet.lead}>
                           <span className="font-bold text-slate-900">
@@ -214,20 +214,20 @@ export default function CvModal({ open, onClose }) {
             </section>
 
             {/* Leadership */}
-            <section className="mt-3">
+            <section className="mt-2.5 print:mt-2">
               <SectionHeading>{cv.leadershipTitle}</SectionHeading>
-              <div className="mt-1.5 flex flex-wrap items-baseline justify-between gap-2">
-                <h3 className="text-[11.5px] font-bold text-slate-900">
+              <div className="mt-1 flex flex-wrap items-baseline justify-between gap-2">
+                <h3 className="text-[11px] font-bold text-slate-900">
                   {leadership.role} —{' '}
                   <span className="font-medium text-slate-700">
                     {leadership.organization}
                   </span>
                 </h3>
-                <span className="font-mono text-[10px] font-medium text-slate-500">
+                <span className="font-mono text-[9.5px] font-medium text-slate-500">
                   {leadership.period}
                 </span>
               </div>
-              <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[11px] leading-[1.5] text-slate-700">
+              <ul className="mt-0.5 list-disc space-y-0.5 pl-4 text-[10.5px] leading-[1.44] text-slate-700">
                 {cv.structuredLeadership.map((item) => (
                   <li key={item.lead}>
                     <span className="font-bold text-slate-900">
@@ -240,18 +240,18 @@ export default function CvModal({ open, onClose }) {
             </section>
 
             {/* Skills 3-Column Grid */}
-            <section className="mt-3">
+            <section className="mt-2.5 print:mt-2">
               <SectionHeading>{cv.skillsTitle}</SectionHeading>
-              <div className="mt-1.5 grid grid-cols-1 gap-2 sm:grid-cols-3 print:grid-cols-3">
+              <div className="mt-1 grid grid-cols-1 gap-2 sm:grid-cols-3 print:grid-cols-3">
                 {skillCategories.map((cat) => (
                   <div
                     key={cat.id}
-                    className="rounded-lg border border-slate-200 bg-slate-50/60 px-2.5 py-2"
+                    className="rounded-lg border border-slate-200 bg-slate-50/60 px-2.5 py-1.5"
                   >
-                    <p className="text-[10.5px] font-bold text-slate-900">
+                    <p className="text-[10px] font-bold text-slate-900">
                       {cat.title}
                     </p>
-                    <p className="mt-0.5 text-[10px] leading-[1.45] text-slate-700">
+                    <p className="mt-0.5 text-[9.5px] leading-[1.4] text-slate-700">
                       {cat.skills.join(' • ')}
                     </p>
                   </div>
