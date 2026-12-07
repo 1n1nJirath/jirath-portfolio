@@ -174,31 +174,31 @@ export const portfolioContent = {
       {
         id: 'hornbill',
         code: 'CASE_01',
-        title: 'HornBill ERP System — Automated Accounting ERP Bot',
-        period: 'Aug 2026 – Present',
+        title: 'HornBill ERP System (V3.4) — Automated Accounting & Tax Compliance Bot',
+        period: 'Aug – Nov 2026 (Active Production)',
         role: 'System Analyst & Workflow Architect',
-        category: 'AI Workflow & ERP Automation',
+        category: 'AI Workflow, ERP & Thai Tax Automation',
         techStack: [
-          'LINE Messaging API',
-          'Google Apps Script',
-          'Gemini API (OCR)',
+          'LINE Flex & Postback API',
+          'Google Apps Script (clasp)',
+          'Gemini API (Structured OCR)',
           'Google Workspace',
         ],
         problem:
-          'Manual financial document entry was slow, fragmented across chat threads, and highly prone to human transcription error during peak accounting cycles.',
+          'Manual receipt entry for family business accounting was slow, scattered across chats, and prone to VAT/WHT compliance mistakes and duplicate bill entries during month-end closing.',
         solution:
-          'Designed an automated LINE chatbot utilizing Gemini API for OCR extraction of complex financial documents. Mapped a 7-step interactive State Machine via webhook for dynamic user data collection and automated pipeline routing into accounting reports.',
+          'Built a LINE OA accounting bot (V3.4) with Gemini Structured JSON OCR, LINE Flex/Postback UI + Rich Menu, a 7-step interactive State Machine, and pre/post-save editing (12 OCR + 6 accounting/tax fields) backed by an immutable Master Data audit log and auto-regenerated PDF payment vouchers. Embedded Thai Revenue Department rules (VAT Sections 86/4, 86/6, 82/3, 82/5; WHT Tor.Por. 4/2528; P.N.D. 3/53) and an interactive 0. Dashboard with 3-way filters and 5 automated accounting/tax reports.',
         outcomes:
-          'Directed end-to-end UAT testing, resolved API Rate-limiting bottlenecks, and implemented an Auto-Discovery protocol to guarantee 24/7 uptime.',
+          'Verified with 30/30 passing V3.4 unit tests, 11/11 Revenue Rule & Parser checks, and E2E Post-Save Edit tests—plus webhook secret auth, duplicate-bill detection, per-user locking, and 429/503 exponential backoff for 24/7 operation.',
         highlights: [
-          { label: 'Workflow States', value: '7 Interactive States' },
-          { label: 'Availability', value: '24/7 Auto-Discovery' },
-          { label: 'Core Engine', value: 'Gemini OCR + GAS' },
+          { label: 'ERP Version', value: 'V3.4 + 0. Dashboard' },
+          { label: 'QA Verification', value: '30/30 Unit + 11/11 Tax Tests' },
+          { label: 'Audit Safety', value: 'Immutable Master + PDF Regen' },
         ],
         diagramType: 'hornbill',
-        diagramTitle: '7-Step State Machine & Gemini OCR Pipeline',
-        diagramSubtitle: 'End-to-End Automated Accounting Bot Architecture',
-        diagramStatus: '24/7 LIVE PIPELINE',
+        diagramTitle: 'V3.4 7-Step State Machine, Thai Tax Rules & 0. Dashboard Pipeline',
+        diagramSubtitle: 'LINE Flex/Postback UI, Pre/Post-Save Edit, Immutable Audit Trail & Automated Tax Reports',
+        diagramStatus: 'V3.4 • 30/30 TESTS PASS',
         errorLoop: {
           badge: 'ERROR HANDLING & RATE-LIMIT AUTO-DISCOVERY LOOP',
           title: 'Resilience Loop: API Rate-Limit Guard + Auto-Discovery Self-Healing',
@@ -332,20 +332,20 @@ export const portfolioContent = {
         id: 'monito',
         code: 'CASE_02',
         title: 'Monito AnurakSciCU — Hybrid-Offline Matchmaking Web App',
-        period: 'May – Nov 2026',
+        period: 'May – Dec 2026',
         role: 'System Designer & Developer',
         category: 'Algorithmic & Hybrid-Offline Systems',
         techStack: ['Python', 'Streamlit', 'Google Sheets API', 'openpyxl', 'PBKDF2'],
         problem:
-          'Student camp pairing events required complex constraint handling (locked/blocked pairs) while operating reliably in remote forest reserves with zero internet connectivity.',
+          'Student camp pairing events required complex constraint handling (locked/blocked pairs and role rules) and food-allergy visibility while operating reliably in remote forest reserves with zero internet connectivity.',
         solution:
-          'Architected a Hybrid-Offline system using Google Sheets API as a headless CMS and automated Excel (openpyxl) exports for zero-internet fallback. Formulated pairing rules into a Hamiltonian Cycle-based algorithm for closed-loop, error-free matching.',
+          'Built a Hybrid-Offline system pairing Google Sheets API (with caching, batch updates, and anti-auto-wipe read protection + auto-retry/reconnect) with automatic Excel (openpyxl) exports for zero-signal camps. Modeled pairing rules as a closed-loop Hamiltonian Cycle with cycle guards, role-based draw rules, reverse lookup, and a 3-box Buddy Profile highlighting allergies.',
         outcomes:
-          'Secured admin controls with PBKDF2 HMAC-SHA256 authentication, rate-limiting, and automated sheet backups for seamless field execution.',
+          'Secured admin controls with PBKDF2 HMAC-SHA256 auth, rate-limiting, device-token locking with admin unlock, HTML escaping against XSS, and automated sheet backups.',
         highlights: [
-          { label: 'Core Algorithm', value: 'Hamiltonian Cycle' },
-          { label: 'Operating Mode', value: 'Hybrid-Offline Fallback' },
-          { label: 'Security', value: 'PBKDF2 HMAC-SHA256' },
+          { label: 'Core Algorithm', value: 'Hamiltonian Cycle + Guards' },
+          { label: 'Resilience', value: 'Anti-Wipe + Zero-Net Excel' },
+          { label: 'Security', value: 'PBKDF2 + Device Lock + XSS' },
         ],
         diagramType: 'monito',
         diagramTitle: 'Hybrid-Offline Architecture & Hamiltonian Cycle Engine',
@@ -613,7 +613,7 @@ export const portfolioContent = {
           'React',
           'TypeScript',
           'Tailwind CSS',
-          'Supabase Realtime',
+          'Supabase / Firebase Switcher',
           'Vitest (53/53 Tests)',
           'Vercel',
         ],
@@ -622,9 +622,9 @@ export const portfolioContent = {
         problem:
           'Live-action university party events (4 teams of 6–10 players) required a sub-500ms realtime multi-screen game show system (Projector/TV, GM Control Deck, and 4 Team Smartphones) without state overwrites, heavy Realtime egress bandwidth (~35–50 KB/broadcast), timer drift, or double-click race conditions.',
         solution:
-          'Architected a Host-Authoritative Realtime System separating /admin (Single Source of Truth broadcast deck with answer editor & host simulator), /display (Read-Only TV/Projector mode with WebP art & BGM synth fallback), and /play (4 mobile controllers with haptics & idempotent PLAYER_ACTION). Engineered compact state diffing (stripStaticDataForSync), host broadcast debouncing, bounded exponential backoff, and monotonic stateVersion guards.',
+          'Architected a Host-Authoritative Realtime System separating /admin (broadcast deck with answer editor, checkpoints, soundboard & host simulator), /display (Read-Only TV/Projector mode with 3D Mansion Doors, WebP art, 12-wedge gacha wheel & live kill feed), and /play (4 mobile controllers with haptics). Engineered compact state diffing (stripStaticDataForSync), host debounce, bounded backoff, and a 1-click Firebase/Supabase realtime backend switcher.',
         outcomes:
-          'Cut Supabase Realtime egress by 90%+ (shrinking payloads from ~35–50 KB down to ~1.5–2.5 KB), decoupled all 4 game engines into Pure Logic backed by 53/53 passing Vitest unit tests across 8 suites, and deployed live on Vercel.',
+          'Cut Supabase Realtime egress by 90%+ (shrinking payloads from ~35–50 KB down to ~1.5–2.5 KB), added 1-click backend failover (Firebase ↔ Supabase), decoupled all 4 game engines into Pure Logic backed by 53/53 passing Vitest unit tests, and deployed live on Vercel.',
         highlights: [
           { label: 'Egress Optimization', value: '90%+ Reduced (~1.5–2.5 KB)' },
           { label: 'QA Coverage', value: '53/53 Vitest Unit Tests' },
@@ -889,35 +889,35 @@ export const portfolioContent = {
       structuredProjects: [
         {
           id: 'hornbill',
-          title: 'HornBill ERP System — Family Business Accounting Bot',
-          period: 'Aug 2026 – Present',
+          title: 'HornBill ERP System (V3.4) — Family Business Accounting Bot',
+          period: 'Aug – Nov 2026',
           role: 'System Analyst & Workflow Designer',
-          stack: 'LINE API • Google Apps Script • Gemini OCR • Google Workspace',
+          stack: 'LINE Flex/Postback • Google Apps Script • Gemini OCR • Google Workspace',
           bullets: [
             {
-              lead: 'Workflow & Tax Rules',
-              text: 'Built a 7-step LINE accounting bot with Gemini OCR, pre/post-save editing, duplicate checks, and Thai VAT/WHT validation straight into Google Sheets reports.',
+              lead: 'Workflow, Dashboard & Tax Rules',
+              text: 'Built a 7-step LINE accounting bot (V3.4) with Gemini OCR, pre/post-save editing, Thai VAT/WHT validation, immutable Master Data, and a 3-way filter 0. Dashboard.',
             },
             {
-              lead: 'Testing & Uptime',
-              text: 'Led end-to-end UAT and handled API rate limits with retry queues, per-user locks, and auto-discovery for steady 24/7 use.',
+              lead: 'QA & Reliability',
+              text: 'Verified with 30/30 V3.4 unit tests + 11/11 tax-rule checks, webhook secret auth, duplicate checks, per-user locks, and 429/503 retries for 24/7 use.',
             },
           ],
         },
         {
           id: 'monito',
           title: 'Monito AnurakSciCU — Hybrid-Offline Camp Matchmaking App',
-          period: 'May – Nov 2026',
+          period: 'May – Dec 2026',
           role: 'System Designer & Developer',
           stack: 'Python • Streamlit • Google Sheets API • openpyxl • PBKDF2',
           bullets: [
             {
               lead: 'Offline Fallback & Matching',
-              text: 'Paired Google Sheets CMS with automatic Excel (openpyxl) exports for zero-signal forest camps, using a closed-loop Hamiltonian Cycle solver for locked/blocked pairs.',
+              text: 'Paired Google Sheets CMS (anti-auto-wipe + auto-retry) with offline Excel (openpyxl) exports, Hamiltonian Cycle matching, and an allergy-first Buddy Profile.',
             },
             {
               lead: 'Security',
-              text: 'Added PBKDF2 HMAC-SHA256 admin login, rate-limiting, device-token locks, and automatic sheet backups.',
+              text: 'Added PBKDF2 HMAC-SHA256 admin login, rate-limiting, device-token locks, HTML escaping against XSS, and automated backups.',
             },
           ],
         },
@@ -939,11 +939,11 @@ export const portfolioContent = {
           title: 'The Krampus Eve — Realtime Multi-Screen Party Game Platform',
           period: 'Nov 2026',
           role: 'System Architect, QA Lead & Developer',
-          stack: 'React • TypeScript • Supabase Realtime • Vitest (53/53) • Vercel',
+          stack: 'React • TypeScript • Supabase/Firebase Switcher • Vitest (53/53) • Vercel',
           bullets: [
             {
               lead: 'Sync Optimization & QA',
-              text: 'Cut Supabase Realtime traffic by 90%+ (~35–50 KB → ~1.5–2.5 KB) with compact sync and host debouncing, backed by 53/53 passing Vitest unit tests.',
+              text: 'Cut Realtime traffic by 90%+ (~35–50 KB → ~1.5–2.5 KB) with compact sync, host debouncing, and a 1-click Firebase/Supabase switcher, backed by 53/53 Vitest unit tests.',
             },
           ],
         },
@@ -1120,31 +1120,31 @@ export const portfolioContent = {
       {
         id: 'hornbill',
         code: 'CASE_01',
-        title: 'HornBill ERP System — บอทบัญชี ERP อัตโนมัติบน LINE',
-        period: 'ส.ค. 2026 – ปัจจุบัน',
+        title: 'HornBill ERP System (V3.4) — บอทบัญชี ERP และตรวจสอบภาษีอัตโนมัติบน LINE',
+        period: 'ส.ค. – พ.ย. 2026 (ใช้งานจริง)',
         role: 'System Analyst & Workflow Architect',
-        category: 'AI Workflow & ERP Automation',
+        category: 'AI Workflow, ERP & Thai Tax Automation',
         techStack: [
-          'LINE Messaging API',
-          'Google Apps Script',
-          'Gemini API (OCR)',
+          'LINE Flex & Postback API',
+          'Google Apps Script (clasp)',
+          'Gemini API (Structured OCR)',
           'Google Workspace',
         ],
         problem:
-          'การบันทึกเอกสารทางการเงินและใบเสร็จแบบ Manual ใช้เวลานาน ข้อมูลกระจัดกระจายในแชท และเกิดความผิดพลาดจากการพิมพ์ซ้ำบ่อยครั้งในช่วงปิดบัญชี',
+          'การบันทึกเอกสารบัญชีและใบกำกับภาษีแบบ Manual ในธุรกิจครอบครัวใช้เวลานาน ข้อมูลกระจัดกระจาย และเสี่ยงต่อการลงบิลซ้ำหรือตีความสิทธิ์ภาษีซื้อ/หัก ณ ที่จ่ายผิดพลาดช่วงปิดงบ',
         solution:
-          'ออกแบบบอท LINE อัตโนมัติที่ใช้ Gemini API ทำ OCR แกะข้อมูลเอกสารทางการเงินที่ซับซ้อน พร้อมวางผัง Interactive State Machine 7 ขั้นตอนผ่าน Webhook เพื่อเก็บข้อมูลจากผู้ใช้และส่งเข้าสู่รายงานบัญชีโดยอัตโนมัติ',
+          'พัฒนาบอทบัญชี LINE (V3.4) ใช้ Gemini Structured JSON OCR, LINE Flex/Postback UI + Rich Menu, State Machine 7 ขั้นตอน และระบบแก้ไขบิลทั้งก่อนและหลังบันทึก (12 ช่อง OCR + 6 ช่องบัญชี/ภาษี) โดยรักษาชีต Master Data ไม่ให้ถูกแก้ พร้อมออกใบสำคัญจ่าย PDF ใหม่อัตโนมัติ ฝังกฎกรมสรรพากร (VAT ม.86/4, 86/6, 82/3, 82/5; หัก ณ ที่จ่าย ท.ป.4/2528; ภ.ง.ด.3/53) และหน้า 0. Dashboard พร้อมตัวกรอง 3 มิติและรายงานภาษี 5 ชุด',
         outcomes:
-          'กำกับการทดสอบ UAT ครบวงจร แก้ไขคอขวดเรื่อง API Rate-limiting และสร้างโปรโตคอล Auto-Discovery เพื่อรักษาการทำงานต่อเนื่อง 24/7',
+          'ผ่านการทดสอบอัตโนมัติ 30/30 V3.4 Unit Tests, 11/11 Revenue Rules & Parser Checks และ E2E Post-Save Edit พร้อมระบบเช็กบิลซ้ำ, Webhook Secret, Per-User Lock และ Exponential Backoff 429/503 เพื่อทำงานต่อเนื่อง 24/7',
         highlights: [
-          { label: 'สถานะการทำงาน', value: '7-Step State Machine' },
-          { label: 'ความพร้อมใช้งาน', value: '24/7 Auto-Discovery' },
-          { label: 'แกนประมวลผล', value: 'Gemini OCR + GAS' },
+          { label: 'เวอร์ชันระบบ', value: 'V3.4 + 0. Dashboard' },
+          { label: 'การทดสอบ QA', value: '30/30 Unit + 11/11 Tax Tests' },
+          { label: 'ความโปร่งใส', value: 'Immutable Master + PDF Regen' },
         ],
         diagramType: 'hornbill',
-        diagramTitle: '7-Step State Machine & Gemini OCR Pipeline',
-        diagramSubtitle: 'ผังการทำงานระบบบัญชีอัตโนมัติแบบครบวงจร 24/7',
-        diagramStatus: '24/7 LIVE PIPELINE',
+        diagramTitle: 'V3.4 7-Step State Machine, Thai Tax Rules & 0. Dashboard Pipeline',
+        diagramSubtitle: 'LINE Flex/Postback UI, แก้ไขก่อน/หลังบันทึก, Immutable Audit Trail และรายงานภาษี 5 ชุด',
+        diagramStatus: 'V3.4 • 30/30 TESTS PASS',
         errorLoop: {
           badge: 'ERROR HANDLING & RATE-LIMIT AUTO-DISCOVERY LOOP',
           title: 'วงจรจัดการความผิดพลาด: ป้องกัน API Rate-limit และกู้คืน Endpoint อัตโนมัติ',
@@ -1278,20 +1278,20 @@ export const portfolioContent = {
         id: 'monito',
         code: 'CASE_02',
         title: 'Monito AnurakSciCU — เว็บแอปจับคู่กิจกรรมแบบ Hybrid-Offline',
-        period: 'พ.ค. – พ.ย. 2026',
+        period: 'พ.ค. – ธ.ค. 2026',
         role: 'System Designer & Developer',
         category: 'Algorithmic & Hybrid-Offline Systems',
         techStack: ['Python', 'Streamlit', 'Google Sheets API', 'openpyxl', 'PBKDF2'],
         problem:
-          'กิจกรรมจับคู่สายรหัส/บัดดี้ค่ายอาสาในคณะต้องการระบบจัดการเงื่อนไขซับซ้อน (คู่ล็อก / คู่ห้ามจับ) แต่หน้างานจริงอยู่ในเขตอนุรักษ์และป่าเขาที่ไม่มีสัญญาณอินเทอร์เน็ตเลย',
+          'กิจกรรมจับคู่สายรหัส/บัดดี้ค่ายอาสาต้องจัดการเงื่อนไขซับซ้อน (คู่ล็อก, คู่ห้ามจับ, กฎตามบทบาท) และแสดงข้อมูลแพ้อาหารชัดเจน ขณะที่หน้างานอยู่ในป่าที่ไม่มีสัญญาณอินเทอร์เน็ตเลย',
         solution:
-          'ออกแบบสถาปัตยกรรม Hybrid-Offline โดยใช้ Google Sheets API เป็น Headless CMS เมื่อมีเน็ต และสร้างไฟล์ Excel (openpyxl) อัตโนมัติเป็นระบบสำรองไร้เน็ต พร้อมแปลงโจทย์การจับคู่เป็นอัลกอริทึม Hamiltonian Cycle แบบวงปิดสมบูรณ์',
+          'พัฒนาสถาปัตยกรรม Hybrid-Offline ใช้ Google Sheets API (พร้อม Caching, Batch Update และระบบกัน Auto-Wipe เมื่ออ่านข้อมูลพลาด + Auto-Retry/Reconnect) คู่กับไฟล์ Excel (openpyxl) สำรองไร้เน็ต ใช้อัลกอริทึม Hamiltonian Cycle พร้อม Cycle Guards, Reverse Lookup และหน้าโปรไฟล์บัดดี้ 3 กล่องเน้นข้อมูลแพ้อาหาร',
         outcomes:
-          'ป้องกันสิทธิ์ผู้ดูแลระบบด้วย PBKDF2 HMAC-SHA256, ระบบจำกัดความถี่การเข้าสู่ระบบ (Rate-limiting) และการสำรองข้อมูล Google Sheet อัตโนมัติ',
+          'ป้องกันสิทธิ์ผู้ดูแลด้วย PBKDF2 HMAC-SHA256, Rate-limiting, ระบบล็อกเครื่อง (Device Token Lock) พร้อมปุ่มปลดล็อก Admin, HTML Escaping กัน XSS และ Auto-Backup อัตโนมัติ',
         highlights: [
-          { label: 'อัลกอริทึมหลัก', value: 'Hamiltonian Cycle' },
-          { label: 'สถาปัตยกรรม', value: 'Hybrid-Offline Fallback' },
-          { label: 'ความปลอดภัย', value: 'PBKDF2 HMAC-SHA256' },
+          { label: 'อัลกอริทึมหลัก', value: 'Hamiltonian Cycle + Guards' },
+          { label: 'ความเสถียร', value: 'กัน Auto-Wipe + Excel ไร้เน็ต' },
+          { label: 'ความปลอดภัย', value: 'PBKDF2 + Device Lock + XSS' },
         ],
         diagramType: 'monito',
         diagramTitle: 'Hybrid-Offline Architecture & Hamiltonian Cycle Engine',
@@ -1559,7 +1559,7 @@ export const portfolioContent = {
           'React',
           'TypeScript',
           'Tailwind CSS',
-          'Supabase Realtime',
+          'Supabase / Firebase Switcher',
           'Vitest (53/53 Tests)',
           'Vercel',
         ],
@@ -1568,9 +1568,9 @@ export const portfolioContent = {
         problem:
           'กิจกรรมปาร์ตี้สดระดับมหาวิทยาลัย (4 ทีม ทีมละ 6–10 คน) ต้องการระบบเกมโชว์หลายหน้าจอที่ซิงก์เร็ว <500ms (จอ TV/Projector, แผงคุม GM และมือถือ 4 ทีม) โดยไม่เกิดปัญหาแย่งเขียนทับ State, ปริมาณทราฟฟิก Realtime Egress สูง (~35–50 KB/ครั้ง), ตัวจับเวลากระตุก หรือการกดเบิ้ล',
         solution:
-          'ออกแบบสถาปัตยกรรม Host-Authoritative Realtime แยก /admin (แผงคุม Broadcast Deck พร้อมตัวแก้ไขเฉลยและ Host Simulator), /display (โหมด TV/Projector แบบ Read-Only ใช้ภาพ WebP และ BGM Synth Fallback) และ /play (มือถือ 4 ทีมพร้อม Haptics และ PLAYER_ACTION) พร้อมปรับปรุงประสิทธิภาพด้วย Compact State Sync (stripStaticDataForSync), Host Debounce, Bounded Backoff และ stateVersion Guard',
+          'ออกแบบสถาปัตยกรรม Host-Authoritative Realtime แยก /admin (แผงคุม Broadcast Deck พร้อมตัวแก้ไขเฉลย, Checkpoints, Soundboard และ Host Simulator), /display (โหมด TV/Projector แบบ Read-Only พร้อมประตู 3D, ภาพ WebP, วงล้อสุ่ม 12 ช่อง และ Kill Feed สด) และ /play (มือถือ 4 ทีมพร้อม Haptics) พร้อม Compact State Sync (stripStaticDataForSync), Host Debounce, Bounded Backoff และปุ่มสลับ Backend 1 คลิก (Firebase ↔ Supabase)',
         outcomes:
-          'ลดปริมาณ Supabase Realtime Egress ลงได้มากกว่า 90% (ลด Payload จาก ~35–50 KB เหลือเพียง ~1.5–2.5 KB), แยกตรรกะทั้ง 4 เกมเป็น Pure Logic 100% ผ่าน Unit Test 53/53 เคส (8 suites) บน Vitest และ Deploy ใช้งานจริงบน Vercel',
+          'ลดปริมาณ Supabase Realtime Egress ลง >90% (~35–50 KB → ~1.5–2.5 KB), รองรับการสลับ Backend สำรอง 1 คลิก (Firebase ↔ Supabase), แยกตรรกะ 4 เกมเป็น Pure Logic ผ่าน Unit Test 53/53 เคส (8 suites) บน Vitest และ Deploy ใช้งานจริงบน Vercel',
         highlights: [
           { label: 'ลดทราฟฟิก Egress', value: 'ลดลง >90% (~1.5–2.5 KB)' },
           { label: 'การทดสอบ QA', value: 'Vitest 53/53 Tests Pass' },
@@ -1835,35 +1835,35 @@ export const portfolioContent = {
       structuredProjects: [
         {
           id: 'hornbill',
-          title: 'HornBill ERP System — ระบบบอทบัญชี ERP อัตโนมัติบน LINE',
-          period: 'ส.ค. 2026 – ปัจจุบัน',
+          title: 'HornBill ERP System (V3.4) — บอทบัญชี ERP และตรวจสอบภาษีบน LINE',
+          period: 'ส.ค. – พ.ย. 2026',
           role: 'System Analyst & Workflow Architect',
-          stack: 'LINE Messaging API • Google Apps Script • Gemini API (OCR) • Google Workspace',
+          stack: 'LINE Flex/Postback • Google Apps Script • Gemini OCR • Google Workspace',
           bullets: [
             {
-              lead: 'ออกแบบระบบและ State Machine',
-              text: 'วางผัง Interactive State Machine 7 ขั้นตอนผ่าน LINE Webhook เชื่อมต่อ Gemini API (OCR) สกัดข้อมูลใบเสร็จ/ใบกำกับภาษี และส่งเข้า Google Sheets ERP อัตโนมัติ ลดความผิดพลาดจากการคีย์มือ',
+              lead: 'ออกแบบระบบ, กฎภาษีและ 0. Dashboard',
+              text: 'สร้างบอทบัญชี LINE (V3.4) State Machine 7 ขั้นตอนพร้อม Gemini OCR, แก้ไขก่อน/หลังบันทึก (รักษา Master Data), ตรวจสิทธิ์ VAT/หัก ณ ที่จ่ายตามกรมสรรพากร และหน้า 0. Dashboard กรอง 3 มิติ',
             },
             {
-              lead: 'ความเสถียรและการทดสอบ UAT',
-              text: 'กำกับการทดสอบ End-to-End UAT แก้คอขวด API Rate-limiting ด้วยระบบคิว และสร้างโปรโตคอล Auto-Discovery เพื่อรับประกันระบบทำงานต่อเนื่อง 24/7',
+              lead: 'ความเสถียรและการทดสอบอัตโนมัติ',
+              text: 'ผ่าน 30/30 V3.4 Unit Tests + 11/11 Tax Checks พร้อมเช็กบิลซ้ำ, Webhook Secret, Per-User Lock และคิว 429/503 เพื่อทำงานต่อเนื่อง 24/7',
             },
           ],
         },
         {
           id: 'monito',
           title: 'Monito AnurakSciCU — เว็บแอปจับคู่กิจกรรมแบบ Hybrid-Offline',
-          period: 'พ.ค. – พ.ย. 2026',
+          period: 'พ.ค. – ธ.ค. 2026',
           role: 'System Designer & Developer',
           stack: 'Python • Streamlit • Google Sheets API • openpyxl • PBKDF2',
           bullets: [
             {
-              lead: 'สถาปัตยกรรม Hybrid-Offline & อัลกอริทึม',
-              text: 'ออกแบบใช้ Google Sheets API เป็น Headless CMS คู่กับไฟล์ Excel (openpyxl) สำหรับพื้นที่ป่าไร้สัญญาณอินเทอร์เน็ต พร้อมคิดค้นอัลกอริทึม Hamiltonian Cycle จับคู่วงปิดสมบูรณ์ รองรับกฎคู่ล็อก/คู่ห้ามจับโดยไม่มีคนตกหล่น',
+              lead: 'Hybrid-Offline & อัลกอริทึมวงปิด',
+              text: 'เชื่อม Google Sheets CMS (กัน Auto-Wipe + Auto-Retry) คู่ไฟล์ Excel (openpyxl) ไร้เน็ต ใช้ Hamiltonian Cycle + Cycle Guards และหน้าโปรไฟล์บัดดี้เน้นข้อมูลแพ้อาหาร',
             },
             {
-              lead: 'ความปลอดภัยและการสำรองข้อมูล',
-              text: 'ปกป้องสิทธิ์ผู้ดูแลด้วย PBKDF2 HMAC-SHA256, ระบบจำกัดความถี่การล็อกอิน (Rate-limiting) และ Auto-Backup สำรองชีตอัตโนมัติก่อนบันทึกทุกครั้ง',
+              lead: 'ความปลอดภัย',
+              text: 'ป้องกันด้วย PBKDF2 HMAC-SHA256, Rate-limiting, Device Token Lock, HTML Escaping กัน XSS และ Auto-Backup',
             },
           ],
         },
@@ -1885,11 +1885,11 @@ export const portfolioContent = {
           title: 'The Krampus Eve — เว็บแอปเกมโชว์ปาร์ตี้แบบ Realtime หลายหน้าจอ',
           period: 'พ.ย. 2026',
           role: 'System Architect, QA Lead & Full-Stack Developer',
-          stack: 'React • TypeScript • Supabase Realtime • Vitest (53/53 Tests) • Vercel',
+          stack: 'React • TypeScript • Supabase/Firebase Switcher • Vitest (53/53 Tests) • Vercel',
           bullets: [
             {
               lead: 'ซิงก์หลายหน้าจอ, ลด Egress >90% และ QA',
-              text: 'ออกแบบ Host-Authoritative แยก /admin (+ Simulator), /display (โหมด TV/Projector + WebP) และมือถือ /play; ลด Supabase Realtime Egress ลง >90% (~35–50 KB → ~1.5–2.5 KB) ด้วย Compact State Sync, Host Debounce, Bounded Backoff และผ่าน Vitest 53/53 เคส',
+              text: 'ออกแบบ Host-Authoritative แยก /admin (+ Checkpoints/Simulator), /display (TV/Projector + WebP) และ /play; ลด Egress >90% พร้อมปุ่มสลับ Firebase/Supabase 1 คลิก และผ่าน Vitest 53/53 เคส',
             },
           ],
         },

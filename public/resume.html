@@ -530,29 +530,27 @@
           <!-- HornBill ERP -->
           <article class="entry">
             <div class="entry-header">
-              <h3 class="entry-title">HornBill ERP System — Family Business Accounting Bot</h3>
-              <span class="entry-period">Aug 2026 – Present</span>
+              <h3 class="entry-title">HornBill ERP System (V3.4) — Family Business Accounting Bot</h3>
+              <span class="entry-period">Aug – Nov 2026</span>
             </div>
             <div class="entry-subrow">
               <span class="entry-role">System Analyst &amp; Workflow Designer (Family Business ERP)</span>
-              <span class="entry-stack">LINE Messaging API • Google Apps Script • Gemini API (OCR) • Google Workspace</span>
+              <span class="entry-stack">LINE Flex/Postback • Google Apps Script • Gemini OCR • Google Workspace</span>
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Replaced manual receipt entry</strong> by designing a LINE chatbot with Gemini OCR that reads
-                slips and tax invoices, checks for duplicates (Vendor Tax ID + Document No.), and writes clean entries
-                straight into Google Sheets accounting reports.
+                <strong>Replaced manual receipt entry</strong> with a LINE Flex/Postback bot + Rich Menu using Gemini
+                OCR to parse slips and tax invoices, catch duplicates (Vendor Tax ID + Doc No.), and feed an interactive
+                <strong>0. Dashboard</strong> (3-way Month/Project/Company filters + 5 automated accounting/tax reports).
               </li>
               <li>
-                <strong>Mapped a 7-step interactive workflow</strong> using LINE Flex/Postback buttons so staff can
-                review, confirm, or edit fields before and after saving (12 OCR fields + 6 accounting/tax fields) while
-                keeping an untouched Master Data audit log and regenerating PDF vouchers automatically.
+                <strong>Mapped a 7-step workflow with pre- and post-save editing</strong> (12 OCR fields + 6 tax fields)
+                while keeping Master Data untouched as an audit log and regenerating PDF payment vouchers automatically.
               </li>
               <li>
-                <strong>Built Thai Revenue Department rules into the flow</strong>—checking VAT input-tax eligibility
-                (Sections 86/4, 86/6, 82/3, 82/5), suggesting WHT rates (Tor.Por. 4/2528) and P.N.D. 3/53 filing from
-                Tax ID checksums, and handling API rate limits (429/503 retries, per-user locks, and auto-discovery) for
-                reliable 24/7 operation.
+                <strong>Built Thai Revenue Department rules &amp; automated QA</strong>—checking VAT eligibility (Sec.
+                86/4, 86/6, 82/3, 82/5), WHT (Tor.Por. 4/2528), and P.N.D. 3/53 filing, verified by <strong>30/30 V3.4
+                unit tests + 11/11 tax-rule checks</strong> with 429/503 retries and per-user locks for 24/7 stability.
               </li>
             </ul>
           </article>
@@ -561,7 +559,7 @@
           <article class="entry">
             <div class="entry-header">
               <h3 class="entry-title">Monito AnurakSciCU — Hybrid-Offline Camp Matchmaking App</h3>
-              <span class="entry-period">May – Nov 2026</span>
+              <span class="entry-period">May – Dec 2026</span>
             </div>
             <div class="entry-subrow">
               <span class="entry-role">System Designer &amp; Developer (Chulalongkorn Conservation Camp)</span>
@@ -569,18 +567,18 @@
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Planned for zero-internet forest camps</strong> by pairing Google Sheets API as an online CMS
-                (with caching and batch updates) with automatic Excel (<code>openpyxl</code>) exports so camp staff can
-                run pairings completely offline when signal drops.
+                <strong>Planned for zero-internet forest camps</strong> by pairing Google Sheets CMS (caching, batch
+                updates, anti-auto-wipe read protection &amp; auto-retry) with automatic Excel (<code>openpyxl</code>)
+                exports so camp staff can run pairings completely offline.
               </li>
               <li>
-                <strong>Turned complex camp rules (locked pairs, blocked pairs, and role limits)</strong> into a
-                closed-loop <strong>Hamiltonian Cycle</strong> matching solver with upfront conflict checks, ensuring
-                every participant is matched cleanly with no broken sub-loops.
+                <strong>Turned complex camp rules (locked/blocked pairs and role limits)</strong> into a closed-loop
+                <strong>Hamiltonian Cycle</strong> solver with cycle guards, reverse lookup, and a 3-box Buddy Profile
+                that puts food-allergy warnings first.
               </li>
               <li>
                 <strong>Protected participant privacy and admin data</strong> using PBKDF2 HMAC-SHA256 login hashing,
-                rate-limiting, device-token locks with admin unlock controls, and automatic sheet backups before each save.
+                rate-limiting, device-token locks with admin unlock, HTML escaping against XSS, and automatic backups.
               </li>
             </ul>
           </article>
@@ -642,7 +640,7 @@
             </div>
             <div class="entry-subrow">
               <span class="entry-role">System Architect, QA Lead &amp; Full-Stack Developer</span>
-              <span class="entry-stack">React • TypeScript • Supabase Realtime • Vitest (53/53 Tests) • Vercel</span>
+              <span class="entry-stack">React • TypeScript • Supabase/Firebase Switcher • Vitest (53/53 Tests) • Vercel</span>
             </div>
             <div class="entry-links">
               Live Web App: <a href="https://krampus-eve-party.vercel.app" target="_blank" rel="noopener noreferrer">krampus-eve-party.vercel.app</a>
@@ -651,9 +649,9 @@
             </div>
             <ul class="bullet-list">
               <li>
-                <strong>Cut Supabase Realtime data usage by 90%+ (~35–50 KB down to ~1.5–2.5 KB per update)</strong> by
-                stripping static presets before broadcast, debouncing host updates, adding bounded retry backoff, and
-                keeping <code>/admin</code> as the single source of truth for <code>/display</code> (TV/Projector mode)
+                <strong>Cut Realtime data usage by 90%+ (~35–50 KB down to ~1.5–2.5 KB per update)</strong> via compact
+                state sync, host debouncing, bounded backoff, and a <strong>1-click Firebase/Supabase switcher</strong>
+                coordinating <code>/admin</code> (checkpoints + soundboard), <code>/display</code> (TV/Projector mode),
                 and 4 mobile controllers (<code>/play</code>).
               </li>
               <li>
