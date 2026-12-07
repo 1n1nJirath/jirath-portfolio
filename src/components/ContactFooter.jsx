@@ -103,16 +103,21 @@ export default function ContactFooter({ onOpenCv }) {
                   <ArrowUpRight className="h-4 w-4 text-slate-500" />
                 </a>
 
-                <a
-                  href={personalInfo.phoneHref}
-                  className="flex items-center justify-between rounded-lg border border-slate-800 bg-slate-950/60 px-3.5 py-2.5 text-slate-200 transition-colors hover:border-teal-500/60 hover:text-white"
+                <button
+                  type="button"
+                  onClick={onOpenCv}
+                  className="flex w-full items-center justify-between rounded-lg border border-slate-800 bg-slate-950/60 px-3.5 py-2.5 text-left text-slate-200 transition-colors hover:border-teal-500/60 hover:text-white"
                 >
                   <span className="inline-flex items-center gap-2.5">
                     <Phone className="h-4 w-4 text-teal-400" />
-                    <span>{personalInfo.phone}</span>
+                    <span>
+                      {lang === 'th'
+                        ? 'เบอร์โทรศัพท์ (ดูในหน้า CV / แจ้งเมื่อติดต่อ)'
+                        : 'Phone (Available in CV / Upon Request)'}
+                    </span>
                   </span>
                   <ArrowUpRight className="h-4 w-4 text-slate-500" />
-                </a>
+                </button>
 
                 <div className="flex items-center gap-2.5 rounded-lg border border-slate-800 bg-slate-950/60 px-3.5 py-2.5 text-slate-300">
                   <MapPin className="h-4 w-4 text-teal-400" />

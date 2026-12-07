@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { FileText, Printer, X } from 'lucide-react'
+import { ExternalLink, FileText, Printer, X } from 'lucide-react'
 import { personalInfo, portfolioContent } from '../data/portfolioData'
 import { useLanguage } from '../context/LanguageContext'
 
@@ -72,11 +72,17 @@ export default function CvModal({ open, onClose }) {
             </h3>
             <p className="text-xs text-slate-500">{cv.subtitle}</p>
           </div>
-          <div className="flex items-center gap-2">
-            <span className="hidden items-center gap-1 rounded-md border border-slate-200 bg-white px-2.5 py-1 font-mono text-[11px] text-slate-600 sm:inline-flex">
+          <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/resume.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-800 transition-colors hover:border-[#0D9488] hover:text-[#0F766E]"
+            >
               <FileText className="h-3.5 w-3.5 text-[#0D9488]" />
-              {cvFileBaseName}.pdf
-            </span>
+              <span>{lang === 'th' ? 'เรซูเม่ 2 หน้า A4 (EN)' : '2-Page A4 Resume'}</span>
+              <ExternalLink className="h-3 w-3 opacity-70" />
+            </a>
             <button
               type="button"
               onClick={handlePrint}
